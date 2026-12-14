@@ -11,10 +11,10 @@
 
 | 프로젝트 | 소개 | 역할 | 링크 |
 |---|---|---|---|
-| **DearBloom** | 졸업 스냅 작가와 고객 매칭 서비스 | 프론트엔드, Astro + Next.js 모노레포 설계 | [서비스](https://dearbloom.co.kr), [코드](https://github.com/Central-MakeUs/dearbloom-client) |
-| **오늘의 우리** | 연인 3줄 일기와 사진 기록 서비스 | 1인 풀스택 (Spring Boot, Next.js, 웹뷰 앱) | [코드](https://github.com/topeanut/ourtoday) |
-| **Loopin** | AI 습관/루틴 플랫폼 | 프론트엔드 파트장, SSE AI 플래너 채팅 | [서비스](https://loopin.co.kr), [코드](https://github.com/ITA-Loopin/loopin-fe) |
-| **ValanSe** | 밸런스게임 투표 서비스 | 팀장, 프론트엔드 파트장 | [서비스](https://valanse.kr), [코드](https://github.com/ValanSee/ValanSe_Web) |
+| **DearBloom** | 졸업 스냅 작가와 고객 매칭 서비스 | 프론트엔드, Astro + Next.js 모노레포 설계 | [서비스](https://dearbloom.co.kr), [App Store](https://apps.apple.com/kr/app/id6792470769), [Google Play](https://play.google.com/store/apps/details?id=kr.co.dearbloom.mobile), [코드](https://github.com/Central-MakeUs/dearbloom-client) |
+| **오늘의 우리** | 연인 3줄 일기와 사진 기록 서비스 | 1인 풀스택 (Spring Boot, Next.js, 웹뷰 앱) | [App Store](https://apps.apple.com/kr/app/id6830693170), [Google Play](https://play.google.com/store/apps/details?id=app.ourtoday), [코드](https://github.com/topeanut/ourtoday) |
+| **Loopin** | AI 습관/루틴 플랫폼 | 프론트엔드 파트장, SSE AI 플래너 채팅 | [서비스](https://loopin.co.kr), [App Store](https://apps.apple.com/kr/app/id6775146643), [Google Play](https://play.google.com/store/apps/details?id=com.loopin.co.kr), [코드](https://github.com/ITA-Loopin/loopin-fe) |
+| **ValanSe** | 밸런스게임 투표 서비스 | 팀장, 프론트엔드 파트장 | [서비스](https://valanse.kr), [App Store](https://apps.apple.com/kr/app/id6829772789), [Google Play](https://play.google.com/store/apps/details?id=com.valanse), [코드](https://github.com/ValanSee/ValanSe_Web) |
 | **agent-skills** | Claude Code용 개발 자동화 스킬 | 1인 | [코드](https://github.com/topeanut/agent-skills) |
 
 네 서비스(DearBloom, 오늘의 우리, Loopin, ValanSe)는 웹과 함께 Google Play, App Store에 출시해 운영하고 있습니다.
@@ -23,4 +23,4 @@
 
 - 포트폴리오: https://leejeonghan.vercel.app
 - 블로그: https://fidcod.tistory.com
-- LinkedIn: https://www.linkedin.com/in/정한-이-02220a411
+- LinkedIn: https://www.linkedin.com/in/leejeonghan
