@@ -9,8 +9,6 @@
 
 ## 사이드 프로젝트
 
-회사 밖에서 팀이나 혼자 기획부터 출시까지 만든 프로젝트입니다. 회사 코드는 비공개라 여기에는 없습니다.
-
 | 프로젝트 | 소개 | 역할 | 링크 |
 |---|---|---|---|
 | **DearBloom** | 졸업 스냅 작가와 고객 매칭 서비스 | 프론트엔드, Astro + Next.js 모노레포 설계 | [서비스](https://dearbloom.co.kr), [App Store](https://apps.apple.com/kr/app/id6792470769), [Google Play](https://play.google.com/store/apps/details?id=kr.co.dearbloom.mobile), [코드](https://github.com/Central-MakeUs/dearbloom-client) |
