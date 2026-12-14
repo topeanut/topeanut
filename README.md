@@ -7,7 +7,9 @@
 - **백엔드**: Node.js/TypeScript, NestJS, Spring Boot, Prisma, PostgreSQL
 - **데이터**: Python, Prefect, BigQuery, Evidence, GA4
 
-## 대표 프로젝트
+## 사이드 프로젝트
+
+회사 밖에서 팀이나 혼자 기획부터 출시까지 만든 프로젝트입니다. 회사 코드는 비공개라 여기에는 없습니다.
 
 | 프로젝트 | 소개 | 역할 | 링크 |
 |---|---|---|---|
