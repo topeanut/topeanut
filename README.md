@@ -5,7 +5,7 @@
 
 - **프론트엔드**: React, Next.js, Astro로 SSR/ISR과 기술 SEO를 적용하고, 레거시 페이지의 Astro 이관을 주도
 - **백엔드**: Node.js/TypeScript, NestJS, Spring Boot, Prisma, PostgreSQL
-- **데이터**: Python, Prefect, BigQuery, Evidence, GA4
+- **데이터**: Python, BigQuery, GA4
 
 ## 사이드 프로젝트
 
